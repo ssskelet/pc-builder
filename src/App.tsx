@@ -183,7 +183,7 @@ export default function App() {
             {build.storage.length > 0 && (
               <div className="mb-4 space-y-2">
                 <div className="text-sm text-neutral-400 mb-1">Выбрано:</div>
-                {build.storage.map((s, i) => (
+                {build.storage.map((s) => (
                   <div key={s.id} className="flex justify-between items-center bg-card border border-lime/30 rounded-xl px-4 py-3">
                     <span>{s.name}</span>
                     <button onClick={() => removeStorage(s.id)} className="text-red-400 text-sm hover:text-red-300">Удалить</button>
