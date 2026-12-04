@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0a0a0a;
+  --color-card: #141414;
+  --color-line: #262626;
+  --color-lime: #a3e635;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100vw); }
+  100% { transform: translateX(-100%); }
+}
